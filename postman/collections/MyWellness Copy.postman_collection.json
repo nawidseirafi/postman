@@ -1,0 +1,292 @@
+{
+  "info": {
+    "_postman_id": "0b795afe-4bf2-4a77-941d-1eb7a1d59dd9",
+    "name": "MyWellness Copy",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "allEvents",
+      "id": "0a69037e-6f07-457b-9d8d-2903e6cdde75",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"dateLimit\": \"0\",\n    \"dateStart\": \"20231023\",\n    \"eventType\": \"Class\",\n    \"timeScope\": \"Custom\"\n}"
+        },
+        "url": {
+          "raw": "https://services.mywellness.com/Core/Facility/0273e18b-52bf-404e-afa6-8bfb2eeccbad/SearchCalendarEvents?_c=de-DE",
+          "protocol": "https",
+          "host": [
+            "services",
+            "mywellness",
+            "com"
+          ],
+          "path": [
+            "Core",
+            "Facility",
+            "0273e18b-52bf-404e-afa6-8bfb2eeccbad",
+            "SearchCalendarEvents"
+          ],
+          "query": [
+            {
+              "key": "_c",
+              "value": "de-DE"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "unbook",
+      "id": "5e074690-0b1b-434f-8c0f-4b620bcb28f3",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "MjAyNDA5MjYwNjE1NDR8NTAzZjA4MjQzOTRlNGNiNGFhZDk4OWUxMmQ3ZGI2MDZ8ZWMxZDM4ZDdkMzU5NDhkMGE2MGNkOGMwYjhmYjlkZjl8M3xXLiBFdXJvcGUgU3RhbmRhcmQgVGltZXxkZS1ERXxiNDdjMjMzMmNkMDM0YmFhYjBmZGEyNmIzMmVhZGMzYXx8fHwxfDF8MHwxMDB8fHw1OHwxMTUxfDB8Y29tLm15d2VsbG5lc3M1.D4FDA7A5B2792326D56D505BF347F01F0853712143A60C73720D9BBBB6C8C39023C719358F4BA207AFB1179F23D0D7A23A3DE4AEEFFF6A41656DAC20EEBC2707",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"partitionDate\": 20240927,\n    \"userId\": \"{{userId}}\"\n}"
+        },
+        "url": {
+          "raw": "https://services.mywellness.com/core/calendarevent/2971ef5d-28de-4df6-8392-5e4c62e17282/unbook?_c=de-DE",
+          "protocol": "https",
+          "host": [
+            "services",
+            "mywellness",
+            "com"
+          ],
+          "path": [
+            "core",
+            "calendarevent",
+            "2971ef5d-28de-4df6-8392-5e4c62e17282",
+            "unbook"
+          ],
+          "query": [
+            {
+              "key": "_c",
+              "value": "de-DE"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "book",
+      "id": "7506f7ba-655c-405c-92da-419854497a65",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"partitionDate\": 20260330,\n    \"userId\": \"{{userId}}\"\n}"
+        },
+        "url": {
+          "raw": "https://services.mywellness.com/core/calendarevent/38c60e29-d812-4e82-a9c3-d23b5436c78c/book?_c=de-DE",
+          "protocol": "https",
+          "host": [
+            "services",
+            "mywellness",
+            "com"
+          ],
+          "path": [
+            "core",
+            "calendarevent",
+            "38c60e29-d812-4e82-a9c3-d23b5436c78c",
+            "book"
+          ],
+          "query": [
+            {
+              "key": "_c",
+              "value": "de-DE"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "if (pm.response.code === 200){",
+              "    var jsonData = pm.response.json();",
+              "    pm.collectionVariables.set(\"token\", jsonData.token);",
+              "    pm.collectionVariables.set(\"userId\", jsonData.data.userContext.id);",
+              "}"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "id": "0dadea79-85d5-4450-918f-d486d6bee1ec"
+          }
+        }
+      ],
+      "id": "7293d4f0-b3e4-4715-bc8f-e1cb1fd13a2a",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-mwapps-client",
+            "value": "mywellnessappios40"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"keepMeLoggedIn\": true,\n    \"password\": \"Ni321KaNi321Ka\",\n    \"username\": \"info@seirafi.de\"\n}"
+        },
+        "url": {
+          "raw": "https://services.mywellness.com/Application/ec1d38d7-d359-48d0-a60c-d8c0b8fb9df9/Login?_c=de-DE",
+          "protocol": "https",
+          "host": [
+            "services",
+            "mywellness",
+            "com"
+          ],
+          "path": [
+            "Application",
+            "ec1d38d7-d359-48d0-a60c-d8c0b8fb9df9",
+            "Login"
+          ],
+          "query": [
+            {
+              "key": "_c",
+              "value": "de-DE"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "participants",
+      "id": "2baed18e-ffc9-499a-8618-8792a06c134f",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"partitionDate\": 20231023\n}"
+        },
+        "url": {
+          "raw": "https://services.mywellness.com/core/calendarevent/b58d64d5-076f-4431-a47b-786578efe011/Participants?_c=de-DE",
+          "protocol": "https",
+          "host": [
+            "services",
+            "mywellness",
+            "com"
+          ],
+          "path": [
+            "core",
+            "calendarevent",
+            "b58d64d5-076f-4431-a47b-786578efe011",
+            "Participants"
+          ],
+          "query": [
+            {
+              "key": "_c",
+              "value": "de-DE"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "e4f4eddd-21f6-4081-b16e-0163827194d4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "id": "423c7431-0a61-403c-81cd-b0ff5b897725",
+      "key": "userId",
+      "value": "b47c2332-cd03-4baa-b0fd-a26b32eadc3a",
+      "type": "string"
+    },
+    {
+      "id": "cfa7de34-0a8f-4d69-9b0d-efb37bf561b3",
+      "key": "token",
+      "value": ""
+    }
+  ]
+}

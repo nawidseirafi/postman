@@ -1,0 +1,1267 @@
+{
+  "info": {
+    "_postman_id": "64edea7f-fa26-412d-86f8-cb25495aadc2",
+    "name": "DOC-AI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "35993593"
+  },
+  "item": [
+    {
+      "name": "Extern",
+      "item": [
+        {
+          "name": "SpeectToText",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{OPENAI_API_KEY}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": "/Users/nawid/Projects/idea/doc-ai/doc/mp3/out002.mp3"
+                },
+                {
+                  "key": "model",
+                  "value": "whisper-1",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://api.openai.com/v1/audio/transcriptions",
+              "protocol": "https",
+              "host": [
+                "api",
+                "openai",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "audio",
+                "transcriptions"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "zippopotam",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.zippopotam.us/de/51519",
+              "protocol": "https",
+              "host": [
+                "api",
+                "zippopotam",
+                "us"
+              ],
+              "path": [
+                "de",
+                "51519"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "openRoutes Copy",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.openrouteservice.org/v2/directions/driving-car?api_key=5b3ce3597851110001cf6248360b6330427a41b38bcd3bb4b5b6ef9a&start=8.681495%2C%2049.41461&end=8.687872%2C%2049.420318",
+              "protocol": "https",
+              "host": [
+                "api",
+                "openrouteservice",
+                "org"
+              ],
+              "path": [
+                "v2",
+                "directions",
+                "driving-car"
+              ],
+              "query": [
+                {
+                  "key": "api_key",
+                  "value": "5b3ce3597851110001cf6248360b6330427a41b38bcd3bb4b5b6ef9a"
+                },
+                {
+                  "key": "start",
+                  "value": "8.681495%2C%2049.41461"
+                },
+                {
+                  "key": "end",
+                  "value": "8.687872%2C%2049.420318"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "openRoutes Addresse",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.openrouteservice.org/v2/directions/driving-car?api_key=5b3ce3597851110001cf6248360b6330427a41b38bcd3bb4b5b6ef9a&start=8.681495%2C%2049.41461&end=8.687872%2C%2049.420318",
+              "protocol": "https",
+              "host": [
+                "api",
+                "openrouteservice",
+                "org"
+              ],
+              "path": [
+                "v2",
+                "directions",
+                "driving-car"
+              ],
+              "query": [
+                {
+                  "key": "api_key",
+                  "value": "5b3ce3597851110001cf6248360b6330427a41b38bcd3bb4b5b6ef9a"
+                },
+                {
+                  "key": "start",
+                  "value": "8.681495%2C%2049.41461"
+                },
+                {
+                  "key": "end",
+                  "value": "8.687872%2C%2049.420318"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "openRoutes planer",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.openrouteservice.org/v2/directions/driving-car?api_key=5b3ce3597851110001cf6248360b6330427a41b38bcd3bb4b5b6ef9a&start=8.681495%2C%2049.41461&end=8.687872%2C%2049.420318",
+              "protocol": "https",
+              "host": [
+                "api",
+                "openrouteservice",
+                "org"
+              ],
+              "path": [
+                "v2",
+                "directions",
+                "driving-car"
+              ],
+              "query": [
+                {
+                  "key": "api_key",
+                  "value": "5b3ce3597851110001cf6248360b6330427a41b38bcd3bb4b5b6ef9a"
+                },
+                {
+                  "key": "start",
+                  "value": "8.681495%2C%2049.41461"
+                },
+                {
+                  "key": "end",
+                  "value": "8.687872%2C%2049.420318"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "openRoutes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.openrouteservice.org/v2/directions/driving-car?api_key=5b3ce3597851110001cf6248360b6330427a41b38bcd3bb4b5b6ef9a&start=8.681495%2C%2049.41461&end=8.687872%2C%2049.420318",
+              "protocol": "https",
+              "host": [
+                "api",
+                "openrouteservice",
+                "org"
+              ],
+              "path": [
+                "v2",
+                "directions",
+                "driving-car"
+              ],
+              "query": [
+                {
+                  "key": "api_key",
+                  "value": "5b3ce3597851110001cf6248360b6330427a41b38bcd3bb4b5b6ef9a"
+                },
+                {
+                  "key": "start",
+                  "value": "8.681495%2C%2049.41461"
+                },
+                {
+                  "key": "end",
+                  "value": "8.687872%2C%2049.420318"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Report",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{OPENAI_API_KEY}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n        \"model\": \"gpt-4o-mini\",\n        \"messages\": [\n            {\n                \"role\": \"system\",\n                \"content\": \"hallo\"\n            }\n        ]\n    }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://api.openai.com/v1/chat/completions",
+              "protocol": "https",
+              "host": [
+                "api",
+                "openai",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "chat",
+                "completions"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "version",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost/doc-ai/v1/version",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "version"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "api.medinfoteck/version",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.medinfoteck.com/doc-ai/v1/version",
+          "protocol": "https",
+          "host": [
+            "api",
+            "medinfoteck",
+            "com"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "version"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "actuator",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://85.214.10.153/doc-ai/v1/actuator",
+          "protocol": "http",
+          "host": [
+            "85",
+            "214",
+            "10",
+            "153"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "actuator"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/doc-ai/v1/actuator/health",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "doc-ai",
+            "v1",
+            "actuator",
+            "health"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "swagger",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.medinfoteck.com/doc-ai/v1/swagger",
+          "protocol": "https",
+          "host": [
+            "api",
+            "medinfoteck",
+            "com"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "swagger"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "openDoc",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://85.214.10.153/doc-ai/v1/v3/api-docs",
+          "protocol": "https",
+          "host": [
+            "85",
+            "214",
+            "10",
+            "153"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "v3",
+            "api-docs"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var jsonData = pm.response.json();",
+              "",
+              "pm.collectionVariables.set(\"token\", jsonData.token);",
+              "pm.collectionVariables.set(\"userID\", jsonData.id);"
+            ],
+            "type": "text/javascript",
+            "packages": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"username\": \"mma-plus-admin\",\n    \"password\": \"sup3rS3cr3t\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.medinfoteck.com/doc-ai/v1/auth/login",
+          "protocol": "https",
+          "host": [
+            "api",
+            "medinfoteck",
+            "com"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/process",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "audioFile",
+              "type": "file",
+              "src": "postman-cloud:///1ef9c186-07dc-4ca0-b15d-bda0f4c6f633"
+            },
+            {
+              "key": "model",
+              "value": "DRV",
+              "type": "text"
+            },
+            {
+              "key": "query",
+              "value": "hallo %s",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "demo",
+              "value": "true",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/documents/process",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "documents",
+            "process"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/location",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"longitude\": \"7.117153\",\n    \"latitude\": \"51.032668\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.medinfoteck.com/doc-ai/v1/client/location",
+          "protocol": "https",
+          "host": [
+            "api",
+            "medinfoteck",
+            "com"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "client",
+            "location"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/audio",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "audioFile",
+              "type": "file",
+              "fileNotInWorkingDirectoryWarning": "This file isn't in your working directory. Teammates you share this request with won't be able to use this file. To make collaboration easier you can setup your working directory in Settings.",
+              "filesNotInWorkingDirectory": [
+                "/Users/nawid/Downloads/sample-6s.wav"
+              ],
+              "src": "postman-cloud:///1ef9c186-07dc-4ca0-b15d-bda0f4c6f633"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://api.medinfoteck.com/doc-ai/v1/client/audio",
+          "protocol": "https",
+          "host": [
+            "api",
+            "medinfoteck",
+            "com"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "client",
+            "audio"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "message",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "audioFile",
+              "type": "file",
+              "fileNotInWorkingDirectoryWarning": "This file isn't in your working directory. Teammates you share this request with won't be able to use this file. To make collaboration easier you can setup your working directory in Settings.",
+              "filesNotInWorkingDirectory": [
+                "/Users/nawid/Downloads/sample-6s.wav"
+              ],
+              "src": "postman-cloud:///1ef9c186-07dc-4ca0-b15d-bda0f4c6f633"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/client/audio",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "client",
+            "audio"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/route",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "[\n    {\n        \"id\": 0,\n        \"street\": \"Sommerkamp Feld\",\n        \"houseNumber\": \"10\",\n        \"postalCode\": \"51519\",\n        \"city\": \"Odenthal\",\n        \"distance\": 0.0,\n        \"duration\": 0.0,\n        \"coordinates\": [\n            51.015141,\n            7.121853\n        ],\n        \"editable\": true\n    },\n    {\n        \"id\": 1,\n        \"street\": \"Ernst-Reuter Straße\",\n        \"houseNumber\": \"17\",\n        \"postalCode\": \"51427\",\n        \"city\": \"Bergisch Gladbach\",\n        \"distance\": 9.0,\n        \"duration\": 18.0,\n        \"coordinates\": null,\n        \"editable\": false\n    }\n]",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.medinfoteck.com/doc-ai/v1/route/calculate/{{userID}}?coordinates=7.121853,51.015141",
+          "protocol": "https",
+          "host": [
+            "api",
+            "medinfoteck",
+            "com"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "route",
+            "calculate",
+            "{{userID}}"
+          ],
+          "query": [
+            {
+              "key": "coordinates",
+              "value": "7.121853,51.015141"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/routes",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/client/routes/{{userID}}?coordinates=7.121853,51.015141",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "client",
+            "routes",
+            "{{userID}}"
+          ],
+          "query": [
+            {
+              "key": "coordinates",
+              "value": "7.121853,51.015141"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/users",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var jsonData = pm.response.json();",
+              "",
+              "pm.collectionVariables.set(\"newUserID\", jsonData.id);"
+            ],
+            "type": "text/javascript",
+            "packages": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"givenName\": \"test\",\n  \"lastName\": \"test\",\n  \"username\": \"test1\",\n  \"password\": \"test\",\n  \"email\": \"test1@test.de\",\n  \"roles\": [\n    \"ADMIN\"\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/users",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"id\": \"bd26e894-abd4-4332-a448-76186c181a04\",\n    \"master\": false,\n    \"givenName\": \"test2\",\n    \"lastName\": \"test\",\n    \"username\": \"test1\",\n    \"password\": \"$2a$10$PsXhhNOYxSZRZGNzn2YYPu0h/WKd4jgaD.aEowG.liAcxjhf4j5Bi\",\n    \"email\": \"test1@test.de\",\n    \"roles\": [\n        \"ADMIN\"\n    ],\n    \"organization\": \"MMA-Plus GmbH\",\n    \"coordinates\": [\"50.9929303\", \"7.127738\"],\n    \"enabled\": true,\n    \"routes\": []\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/users",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.medinfoteck.com/doc-ai/v1/users",
+          "protocol": "https",
+          "host": [
+            "api",
+            "medinfoteck",
+            "com"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/users/{id}",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"id\": \"69ffb08b-4c91-4661-9d77-8b56b4af62f9\",\n    \"givenName\": \"John\",\n    \"lastName\": \"Doe\",\n    \"username\": \"mma-plus\",\n    \"password\": \"$2a$10$Iw2nHtz6Y0Nx3SMOgb59NOsmQeDBQubbYPYC.z6hbkGvyw5Teizcq\",\n    \"email\": \"info@mma-plus.de\",\n    \"roles\": [\n        \"ADMIN\",\n        \"USER\"\n    ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.medinfoteck.com/doc-ai/v1/users/{{userID}}",
+          "protocol": "https",
+          "host": [
+            "api",
+            "medinfoteck",
+            "com"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "users",
+            "{{userID}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/users/organization/{id}",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"givenName\": \"test\",\n  \"lastName\": \"test\",\n  \"username\": \"test1\",\n  \"password\": \"test\",\n  \"email\": \"test@test.de\",\n  \"models\": [\n    \"DRV\"\n  ],\n  \"roles\": [\n    \"ADMIN\"\n  ],\n  \"organization\": \"TestCompany\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/users/organization/{{organizationId}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "users",
+            "organization",
+            "{{organizationId}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/users/{id}",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"givenName\": \"test\",\n  \"lastName\": \"test\",\n  \"username\": \"test1\",\n  \"password\": \"test\",\n  \"email\": \"test@test.de\",\n  \"models\": [\n    \"DRV\"\n  ],\n  \"roles\": [\n    \"ADMIN\"\n  ],\n  \"organization\": \"TestCompany\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/users/{{newUserID}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "users",
+            "{{newUserID}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/organizations",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/organizations",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "organizations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/organizations",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var jsonData = pm.response.json();",
+              "",
+              "pm.collectionVariables.set(\"organizationId\", jsonData.id);",
+              "pm.collectionVariables.set(\"organizationName\", jsonData.name);"
+            ],
+            "type": "text/javascript",
+            "packages": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"TestCompany\",\n    \"department\": \"Test\",\n    \"departmentNumber\": \"12345\",\n    \"accountNumber\": \"1234456\",\n    \"address\": {\n        \"postalCode\": \"12345\",\n        \"street\": \"Bahnhofstarsse\",\n        \"streetNumber\": \"Hier\",\n        \"city\": \"Berlin\",\n        \"organization\": \"Test\"\n    },\n    \"roles\": [\n        \"SUPER_ADMIN\"\n    ],\n    \"users\": [\n        {\n            \"givenName\": \"test\",\n            \"lastName\": \"test\",\n            \"username\": \"test\",\n            \"password\": \"test\",\n            \"email\": \"test@test.de\",\n            \"models\": [\n                \"DRV\"\n            ],\n            \"roles\": [\n                \"ADMIN\"\n            ],\n            \"organization\": \"TestCompany\"\n        }\n    ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/organizations",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "organizations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/organization/{id}",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/organizations/{{organizationId}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "organizations",
+            "{{organizationId}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/organizations",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"id\": \"{{organizationId}}\",\n    \"name\": \"TestCompany\",\n    \"department\": \"Test1\",\n    \"departmentNumber\": \"12345\",\n    \"accountNumber\": \"1234456\",\n    \"address\": {\n        \"city\": \"Berlin\",\n        \"street\": \"Bahnhofstarsse\",\n        \"postalCode\": \"12345\",\n        \"streetNumber\": \"Hier\"\n    },\n    \"roles\": [\n        \"SUPER_ADMIN\"\n    ],\n    \"models\": [],\n    \"enabled\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/organizations",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "organizations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/organization/name/{name}",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/organizations/name/{{organizationName}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "organizations",
+            "name",
+            "{{organizationName}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/organization/{id}",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/doc-ai/v1/organizations/{{organizationId}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "doc-ai",
+            "v1",
+            "organizations",
+            "{{organizationId}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "location",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "location",
+          "host": [
+            "location"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "token",
+      "value": "qwerqwerwer"
+    },
+    {
+      "key": "OPENAI_API_KEY",
+      "value": "test"
+    },
+    {
+      "key": "userID",
+      "value": "e33ac8a1-bb10-4af9-912c-6762dc12b4c1",
+      "type": "string"
+    },
+    {
+      "key": "organizationId",
+      "value": "99b621bf-b37e-49db-a2de-a99c14d89c73"
+    },
+    {
+      "key": "newUserID",
+      "value": ""
+    },
+    {
+      "key": "organizationName",
+      "value": ""
+    }
+  ]
+}

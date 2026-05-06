@@ -1,0 +1,35 @@
+{
+  "info": {
+    "_postman_id": "ca5a5f3f-748d-4571-bad0-319d6d58c552",
+    "name": "Hue Copy",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "https://192.168.178.48/api",
+      "id": "e9201978-9f2b-4271-995f-94efbcbb7e59",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "https://192.168.178.48/api",
+          "protocol": "https",
+          "host": [
+            "192",
+            "168",
+            "178",
+            "48"
+          ],
+          "path": [
+            "api"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "info": {
+    "_postman_id": "6f864182-ef1c-4841-893c-ed18779f8679",
+    "name": "Hue",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "35993593"
+  },
+  "item": [
+    {
+      "name": "https://192.168.178.48/api",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "https://192.168.178.48/api",
+          "protocol": "https",
+          "host": [
+            "192",
+            "168",
+            "178",
+            "48"
+          ],
+          "path": [
+            "api"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
